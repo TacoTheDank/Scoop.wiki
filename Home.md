@@ -8,7 +8,6 @@
 3. Install the app on your phone
 4. Open a command prompt
 5. Type the command below and press enter
-Code:
 ```
 adb shell pm grant taco.scoop android.permission.READ_LOGS
 ```
