@@ -1,4 +1,4 @@
-Welcome to the Scoop instruction manual!
+### Welcome to the Scoop instruction manual!
 
 
 
